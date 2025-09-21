@@ -1,5 +1,3 @@
-I have taken the questions from the provided PDF and answered them based on the knowledge from all of your uploaded course materials.
-
 ### **Q.1. Your organization is exploring alternative process models to improve the Software Development Life Cycle (SDLC) for cloud-native applications. You have been tasked to analyze these models and suggest improvements. Answer the following questions:**
 
 **A. Compare the different stages of the SDLC in the V-Model with respect to the waterfall model and explain where they differ? [3 Marks]**
